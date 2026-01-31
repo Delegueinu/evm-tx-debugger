@@ -1,0 +1,12 @@
+{
+  "version": "1.0.0",
+  "organization": "OnlySwaps",
+  "date": "January 2026",
+  "abstract": "Systematic approach to debug failed EVM transactions using Foundry's cast CLI. Diagnoses reverts in 10-30 seconds instead of minutes. Covers 8 common failure patterns (slippage, deadline, allowance, balance, nonce, gas, paused, access control) across 12+ networks. Includes protocol-specific checks for Uniswap, 1inch, Permit2, NFT mints, bridges, and lending protocols.",
+  "references": [
+    "https://book.getfoundry.sh/cast/",
+    "https://docs.blockscout.com/devs/apis",
+    "https://docs.uniswap.org/",
+    "https://github.com/Uniswap/permit2"
+  ]
+}
